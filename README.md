@@ -543,7 +543,7 @@ copies or substantial portions of the Software.
 ---
 ## 👤 Author
 **Aravind**
-- GitHub: [Aravind-2803](https://github.com/Aravind-2803/Laundry-Management-System)
+- GitHub: [Aravind-2803](https://github.com/Aravind-2803/Sports-Fixture-Generator)
 - Email: aravindv2803@gmail.com
 ---
 
